@@ -1,0 +1,17 @@
+# Python dependencies for Document Q&A Chatbot
+# Install with: pip install -r requirements.txt
+
+# Web framework (like Laravel/Symfony for PHP)
+flask==3.0.0
+
+# Anthropic Claude API SDK
+anthropic==0.39.0
+
+# For handling file uploads
+werkzeug==3.0.1
+
+# For reading different file types (optional, for future expansion)
+python-docx==1.1.0
+
+# Environment variable management
+python-dotenv==1.0.0
